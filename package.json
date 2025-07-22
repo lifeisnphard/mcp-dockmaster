@@ -57,7 +57,7 @@
     "@eslint/js": "^9.27.0",
     "@lobehub/i18n-cli": "^1.21.0",
     "@nx/js": "^21.1.2",
-    "@nx/react": "^21.1.2",
+    "@nx/react": "^21.3.2",
     "@nx/vite": "^21.1.2",
     "@tauri-apps/cli": "2.5.0",
     "@types/lunr": "^2.3.7",
